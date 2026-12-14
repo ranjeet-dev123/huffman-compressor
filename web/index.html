@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Huffman File Compressor</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🗜 Huffman File Compressor</h1>
+      <p class="subtitle">Data Structures Showcase — Binary Tree • Min-Heap • Bit Packing</p>
+    </header>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="compress">Compress</button>
+      <button class="tab" data-tab="decompress">Decompress</button>
+    </div>
+
+    <section class="panel active" id="panel-compress">
+      <div class="dropzone" id="drop-compress">
+        <div class="dz-icon">📄</div>
+        <p><strong>Drop a file here</strong> or <label class="browse">browse
+          <input type="file" id="file-compress" hidden /></label></p>
+        <p class="hint">Any file — text, image, PDF. Text gets best compression.</p>
+        <div class="file-info" id="info-compress"></div>
+      </div>
+      <button class="action-btn" id="btn-compress" disabled>🗜 Compress Now</button>
+      <div class="result" id="result-compress"></div>
+    </section>
+
+    <section class="panel" id="panel-decompress">
+      <div class="dropzone" id="drop-decompress">
+        <div class="dz-icon">🗂</div>
+        <p><strong>Drop a .huff file here</strong> or <label class="browse">browse
+          <input type="file" id="file-decompress" hidden /></label></p>
+        <p class="hint">Accepts files previously compressed by this tool.</p>
+        <div class="file-info" id="info-decompress"></div>
+      </div>
+      <button class="action-btn" id="btn-decompress" disabled>📂 Decompress Now</button>
+      <div class="result" id="result-decompress"></div>
+    </section>
+
+    <footer>
+      <p>C backend • WinSock HTTP/1.1 server • Multipart parser • Bit-level I/O</p>
+    </footer>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
